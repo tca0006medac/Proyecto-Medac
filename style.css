@@ -1,0 +1,216 @@
+/* === Fondo general === */
+html,
+body {
+  height: 100%;
+}
+
+/* === Fondo personalizado para navbar === */
+.bg-custom-navbar {
+  background-color: #6f00ff !important;
+}
+.navbar {
+  position: relative;
+  z-index: 1050;
+}
+
+.logo-navbar {
+  max-height: 50px;
+  width: auto;
+}
+
+/* === Estilo del header y carousel === */
+
+.hero-container {
+  position: relative;
+  height: 90vh;
+  width: 100%;
+  color: white;
+  overflow: hidden;
+}
+
+/* === Texto superpuesto del Hero === */
+.hero-text {
+  padding: 2.5rem;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 15px;
+  text-align: left;
+  max-width: 50%;
+  margin-left: 10%;
+}
+
+.hero-text-wrapper {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  align-items: flex-start;
+  padding-top: 15vh;
+}
+
+#eventCarousel {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+/* === Ajustes para el título dentro del Hero === */
+.hero-text h1 {
+  color: white;
+}
+
+/* === AJUSTES RESPONSIVE COMPLETOS === */
+
+/* Tablets (hasta 992px) */
+@media (max-width: 992px) {
+  .hero-text {
+    max-width: 70%;
+    margin-left: 8%;
+  }
+}
+
+/* Móviles (hasta 768px) */
+@media (max-width: 768px) {
+  .hero-container {
+    height: 80vh;
+  }
+
+  /* Centramos el contenido del wrapper */
+  .hero-text-wrapper {
+    justify-content: center;
+  }
+
+  .hero-text {
+    max-width: 85%;
+    margin-left: 0;
+    text-align: center;
+    padding: 1.5rem;
+  }
+
+  .hero-text .d-sm-flex {
+    justify-content: center !important;
+  }
+}
+
+/* Móviles pequeños (hasta 480px) */
+@media (max-width: 480px) {
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+  .hero-text .lead {
+    font-size: 0.9rem;
+  }
+  .hero-text .btn {
+    width: 100%;
+  }
+}
+
+/* === Navbar: enlaces blancos === */
+.navbar .nav-link {
+  color: white !important;
+}
+
+/* === Carrusel de eventos === */
+#eventCarousel {
+  height: 100vh;
+}
+
+#eventCarousel .carousel-item {
+  height: 85vh;
+}
+
+#eventCarousel .carousel-item img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  bottom: 30px;
+  padding-bottom: 20px;
+  max-height: none;
+  overflow: visible;
+}
+
+.carousel-caption .btn {
+  white-space: nowrap;
+  font-size: 1rem;
+  padding: 0.5rem 1rem;
+}
+.carousel-control-prev,
+.carousel-control-next {
+  width: 10%;
+}
+
+/* === Tarjetas de eventos === */
+.event-card {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.8s ease;
+  background-color: #fff;
+  position: relative;
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.event-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.event-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* === Menú de usuario desplegable === */
+.user-hover:hover .dropdown-menu {
+  display: block;
+  margin-top: 0;
+}
+
+.user-hover .dropdown-menu {
+  position: absolute;
+  z-index: 9999;
+  min-width: 180px;
+  transform: translateX(-20%);
+}
+h1 {
+  color: black;
+}
+
+/* === Botón de Favoritos === */
+.favorite-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1.2rem;
+  color: #6f00ff;
+  transition: all 0.2s ease-in-out;
+  z-index: 10;
+}
+
+.favorite-btn:hover {
+  background-color: white;
+  transform: scale(1.1);
+}
+
+.favorite-btn.active {
+  color: red;
+}
