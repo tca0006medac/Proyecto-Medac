@@ -1,0 +1,1 @@
+Development of a comprehensive web application for event management and booking using PHP, MySQL, JavaScript, HTML, and CSS. Implementation of a user authentication system, modules for event creation, booking processes, and interactive features such as “Favourites” and cancellations using AJAX, applying secure coding practices.
